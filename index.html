@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>MEVE MIX</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header>
+
+        <div class="logo">
+            MEVE <span>MIX</span>
+        </div>
+
+        <nav>
+            <a href="#home">Bosh sahifa</a>
+            <a href="#about">Biz haqimizda</a>
+            <a href="#products">Mahsulotlar</a>
+            <a href="#contact">Aloqa</a>
+        </nav>
+
+        <button class="menu-btn" onclick="toggleMenu()">☰</button>
+
+    </header>
+
+
+    <!-- HERO -->
+    <section class="hero" id="home">
+
+        <div class="hero-text">
+
+            <p class="small-title">WELCOME TO</p>
+
+            <h1>
+                MEVE <span>MIX</span>
+            </h1>
+
+            <p>
+                Sifat, zamonaviylik va o‘ziga xos ta’m —
+                barchasi bir joyda.
+            </p>
+
+            <button onclick="showMessage()">
+                Batafsil
+            </button>
+
+        </div>
+
+
+        <div class="hero-card">
+
+            <div class="circle"></div>
+
+            <h2>MEVE MIX</h2>
+
+            <p>Premium Quality</p>
+
+        </div>
+
+    </section>
+
+
+    <!-- ABOUT -->
+    <section class="about" id="about">
+
+        <h2>Biz haqimizda</h2>
+
+        <p>
+            MEVE MIX — zamonaviy va sifatli mahsulotlarni
+            bir joyga jamlagan brend.
+            Biz mijozlarimizga eng yaxshi xizmat va
+            yuqori sifatni taqdim etishga harakat qilamiz.
+        </p>
+
+    </section>
+
+
+    <!-- PRODUCTS -->
+    <section class="products" id="products">
+
+        <h2>Bizning mahsulotlar</h2>
+
+        <div class="cards">
+
+            <div class="card">
+
+                <div class="card-icon">🍓</div>
+
+                <h3>Fresh Mix</h3>
+
+                <p>
+                    Yangi va mazali mahsulotlar.
+                </p>
+
+                <button onclick="buyProduct('Fresh Mix')">
+                    Tanlash
+                </button>
+
+            </div>
+
+
+            <div class="card">
+
+                <div class="card-icon">🍊</div>
+
+                <h3>Orange Mix</h3>
+
+                <p>
+                    Tabiiy va yoqimli ta’m.
+                </p>
+
+                <button onclick="buyProduct('Orange Mix')">
+                    Tanlash
+                </button>
+
+            </div>
+
+
+            <div class="card">
+
+                <div class="card-icon">🍇</div>
+
+                <h3>Premium Mix</h3>
+
+                <p>
+                    Maxsus premium mahsulot.
+                </p>
+
+                <button onclick="buyProduct('Premium Mix')">
+                    Tanlash
+                </button>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- CONTACT -->
+    <section class="contact" id="contact">
+
+        <h2>Biz bilan bog‘laning</h2>
+
+        <p>
+            Telefon raqamimiz:
+        </p>
+
+        <h3 class="phone">
+            90 962 7474
+        </h3>
+
+        <a
+            class="phone-btn"
+            href="tel:+998909627474"
+        >
+            📞 Qo‘ng‘iroq qilish
+        </a>
+
+    </section>
+
+
+    <!-- FOOTER -->
+    <footer>
+
+        <p>
+            © 2026 MEVE MIX. Barcha huquqlar himoyalangan.
+        </p>
+
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
