@@ -1,39 +1,164 @@
+
 <!DOCTYPE html>
 <html lang="uz">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Dadajon, Tuğilgan Kuningiz Bilan!</title>
-  <link rel="stylesheet" href="style.css">
-  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700;800&display=swap" rel="stylesheet">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dadam — Tug‘ilgan kuningiz bilan!</title>
+<link rel="stylesheet" href="style.css">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
 </head>
 <body>
 
-  <div class="stars"></div>
+<div class="loader" id="loader">
+  <div class="loader-star">✦</div>
+  <h2>DADAM UÇUN</h2>
+  <p>Eng maxsus kun...</p>
+</div>
 
-  <header>
-    <h2>❤️ DADAM UÇUN ❤️</h2>
-  </header>
+<div class="particles" id="particles"></div>
+<div class="top-glow"></div>
 
-  <main>
-    <div class="cake">🎂</div>
-    <p class="small">BUGUN MAXSUS KUN!</p>
+<nav>
+  <a class="logo" href="#">D<span>♥</span>DAM</a>
+  <div class="nav-links">
+    <a href="#home">Böş sahifa</a>
+    <a href="#about">Tabrik</a>
+    <a href="#gallery">Xotiralar</a>
+    <a href="#gift">Sovğa</a>
+  </div>
+  <a href="#gift" class="nav-btn">❤️ Dadam uchun</a>
+</nav>
 
-    <h1>DADAJON,<br><span>TUĞILGAN KUNINGIZ BILAN!</span></h1>
-
-    <p class="message">
-      Siz dunyodagi eng yaxşi dadajonsiz!
-      Doimo sağ-salomat, baxtli va
-      yuzingizdan tabassum arimasin!
+<section class="hero" id="home">
+  <div class="hero-content">
+    <div class="gold-line"></div>
+    <p class="eyebrow">✦ BUGUN ENG AJOYIB KUN ✦</p>
+    <h1>Tuğilgan<br>kuningiz <span>bilan!</span></h1>
+    <p class="hero-subtitle">
+      Dunyodagi eng mehribon, eng aziz va eng yaxshi dadamga
+      bag‘işlanadi...
     </p>
+    <div class="hero-buttons">
+      <a href="#about" class="gold-btn">Tabrikni öqiş →</a>
+      <a href="#gallery" class="outline-btn">Xotiralarimiz</a>
+    </div>
+    <div class="hero-bottom">
+      <span>♥</span> SIZNI JUDA YAXŞI KÖRAMAN
+    </div>
+  </div>
 
-    <button onclick="showWish()">🎁 Sovğani oçiş</button>
+  <div class="hero-visual">
+    <div class="orbit orbit-one"></div>
+    <div class="orbit orbit-two"></div>
+    <div class="hero-circle">
+      <div class="big-cake">🎂</div>
+      <div class="cake-caption">HAPPY BIRTHDAY</div>
+    </div>
+    <div class="floating f1">✦</div>
+    <div class="floating f2">✨</div>
+    <div class="floating f3">♥</div>
+    <div class="floating f4">✧</div>
+  </div>
+</section>
 
-    <div id="wish"></div>
+<div class="ticker">
+  <div class="ticker-track">
+    <span>HAPPY BIRTHDAY ✦ DADAM ✦ ENG AZIZ INSON ✦</span>
+    <span>HAPPY BIRTHDAY ✦ DADAM ✦ ENG AZIZ INSON ✦</span>
+  </div>
+</div>
 
-    <p class="love">Sizni juda yaxşi köraman! ❤️</p>
-  </main>
+<section class="about section" id="about">
+  <p class="eyebrow">✦ MAXSUS TABRIK ✦</p>
+  <h2>Aziz <span>dadam!</span></h2>
+  <div class="about-card">
+    <div class="quote-mark">“</div>
+    <p>
+      Dadajon, tuğilgan kuningiz muborak bölşin!
+      Siz mening hayotimdagi eng qadrli insonlardan birisiz.
+      Har doim bizning baxtimiz va quvonçimiz uçun
+      mehnat qilasiz. Sizga uzoq umr, mustahkam soğlik,
+      çeksiz baxt va omad tilayman.
+      Har bir kuningiz quvonçga, har bir oningiz
+      baxtga tölsin!
+    </p>
+    <div class="signature">Mehr bilan, farzandingiz ❤️</div>
+  </div>
+</section>
 
-  <script src="script.js"></script>
+<section class="qualities section">
+  <p class="eyebrow">✦ SIZ BIZ UÇUN ✦</p>
+  <h2>Eng zo‘r <span>dadamizsiz!</span></h2>
+  <div class="quality-grid">
+    <div class="quality-card">
+      <div>❤️</div>
+      <h3>Mehribon</h3>
+      <p>Bizga doimo mehr berasiz.</p>
+    </div>
+    <div class="quality-card">
+      <div>🛡️</div>
+      <h3>Himoyam</h3>
+      <p>Har doim bizni qöllab-quvvatlaysiz.</p>
+    </div>
+    <div class="quality-card">
+      <div>🌟</div>
+      <h3>Faxrim</h3>
+      <p>Siz bilan doimo faxrlanaman.</p>
+    </div>
+    <div class="quality-card">
+      <div>👑</div>
+      <h3>Qahramonim</h3>
+      <p>Siz mening eng katta qahramonimsiz.</p>
+    </div>
+  </div>
+</section>
+
+<section class="gallery section" id="gallery">
+  <p class="eyebrow">✦ BIZNING XOTIRALAR ✦</p>
+  <h2>Unutilmas <span>lahzalar</span></h2>
+  <p class="section-desc">Birgalikdagi eng qadrli xotiralarimiz.</p>
+  <div class="gallery-grid">
+    <div class="photo photo-one"><span>01 · ❤️</span><div>Baxtli kunlar</div></div>
+    <div class="photo photo-two"><span>02 · ✨</span><div>Oilamiz</div></div>
+    <div class="photo photo-three"><span>03 · 🌟</span><div>Qadrli lahzalar</div></div>
+  </div>
+  <p class="gallery-note">Bu joylarga dadangiz bilan tushgan rasmlaringizni joylashtiring.</p>
+</section>
+
+<section class="gift-section section" id="gift">
+  <div class="gift-glow"></div>
+  <p class="eyebrow">✦ SIZ UÇUN MAXSUS ✦</p>
+  <h2>Sizga bir <span>sovğam bor!</span></h2>
+  <p class="section-desc">Qani, sovğani oçib köring!</p>
+  <div class="gift-box" id="giftBox">🎁</div>
+  <button class="gold-btn gift-button" onclick="openGift()">Sovğani oçiş ✨</button>
+  <div class="gift-message" id="giftMessage">
+    <div class="gift-heart">❤️</div>
+    <h3>DADАJONIM!</h3>
+    <p>
+      Mening eng katta sovğam — bu sizning borligingiz!
+      Doimo yonimizda böling. Sizni juda-juda yaxshi köraman!
+    </p>
+    <div class="gift-sign">Sizning farzandingiz ❤️</div>
+  </div>
+</section>
+
+<section class="final-section">
+  <div class="final-star">✦</div>
+  <p>BU KUN FAQAT SIZ UÇUN!</p>
+  <h2>Bizning faxrimiz<br><span>— DADAM!</span></h2>
+  <p>Tuğilgan kuningiz yana bir bor muborak bölşin!</p>
+  <div class="final-hearts">♥ ♥ ♥</div>
+</section>
+
+<footer>
+  <div class="logo">D<span>♥</span>DAM</div>
+  <p>Mehr bilan yaratildi ❤️</p>
+  <small>© 2026 · Dadam uchun maxsus</small>
+</footer>
+
+<div id="confetti"></div>
+<script src="script.js"></script>
 </body>
 </html>
